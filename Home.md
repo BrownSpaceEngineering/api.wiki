@@ -1,5 +1,5 @@
 Welcome to the api wiki!
 
-### Models
+### API Data Routes
 
-We did X by doing this...
+* [Preamble](https://github.com/BrownSpaceEngineering/api/wiki/Preamble)
