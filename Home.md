@@ -1,5 +1,7 @@
 Welcome to the api wiki!
 
+### [API Status Codes](https://github.com/BrownSpaceEngineering/api/wiki/API-Status-Codes)
+
 ### API Data Routes
 
 * [Preamble](https://github.com/BrownSpaceEngineering/api/wiki/Preamble)
