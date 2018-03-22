@@ -8,4 +8,4 @@ Welcome to the api wiki!
 * [Raw](https://github.com/BrownSpaceEngineering/api/wiki/Raw)
 * [ErrorInfo](https://github.com/BrownSpaceEngineering/api/wiki/ErrorInfo)
 * Battery Charging
-  - 
+  - [Analog Voltage](https://github.com/BrownSpaceEngineering/api/wiki/BatteryChargingAnalogVoltage)
