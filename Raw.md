@@ -30,11 +30,11 @@ Retrieves all raw transmissions
 
 ***
 
-**URL** : `/equisat/data/preamble/5`
+**URL** : `/equisat/data/raw/5`
 
 **Method** : `GET`
 
-Retrieve preamble with id 8
+Retrieve raw with id 8
 
 ## Success Response
 
