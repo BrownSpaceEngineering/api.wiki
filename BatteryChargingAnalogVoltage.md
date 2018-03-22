@@ -39,7 +39,6 @@ Retrieves all batteryChargingAnalogVoltages
   "tid": 2
 }]
 ```
-```
 
 ***
 
