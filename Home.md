@@ -12,3 +12,10 @@ Welcome to the api wiki!
   - [Digital Signal](https://github.com/BrownSpaceEngineering/api/wiki/BatteryChargingDigitalSignal)
 * [Reboot count](https://github.com/BrownSpaceEngineering/api/wiki/Reboot-Count)
 * [Time to flash]
+* [Event history]
+* Imu
+  - [IMU Gyroscope]
+  - [IMU Magnetometer]
+  - [IMU Accelerometer]
+* IR
+  - [IR Ambient Temperature]
