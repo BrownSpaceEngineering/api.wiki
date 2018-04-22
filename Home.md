@@ -10,5 +10,5 @@ Welcome to the api wiki!
 * Battery Charging
   - [Analog Voltage](https://github.com/BrownSpaceEngineering/api/wiki/BatteryChargingAnalogVoltage)
   - [Digital Signal](https://github.com/BrownSpaceEngineering/api/wiki/BatteryChargingDigitalSignal)
-* [Reboot count]
+* [Reboot count](https://github.com/BrownSpaceEngineering/api/wiki/Reboot-Count)
 * [Time to flash]
