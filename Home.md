@@ -9,6 +9,6 @@ Welcome to the api wiki!
 * [ErrorInfo](https://github.com/BrownSpaceEngineering/api/wiki/ErrorInfo)
 * Battery Charging
   - [Analog Voltage](https://github.com/BrownSpaceEngineering/api/wiki/BatteryChargingAnalogVoltage)
-  - Digital Signal
+  - [Digital Signal](https://github.com/BrownSpaceEngineering/api/wiki/Digital-Signal)
 * [Reboot count]
 * [Time to flash]
