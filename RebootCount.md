@@ -30,7 +30,7 @@ Retrieves all rebootCounts
   "tid": 2
 },{
   "id": 4,
-  "index": "3",
+  "count": "3",
   "timestamp": 17,
   "tid": 2
 }]
@@ -53,7 +53,7 @@ Retrieve rebootCount with id 5
 ```json
 {
   "id": 5,
-  "index": "4",
+  "count": "4",
   "timestamp": 17,
   "tid": 2
 }
