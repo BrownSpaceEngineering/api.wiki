@@ -1,4 +1,4 @@
-# Preamble
+# Battery Charging Analog Voltage
 
 **URL** : `/equisat/data/batteryCharging/analogVoltage`
 
