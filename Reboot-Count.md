@@ -1,4 +1,4 @@
-# Preamble
+# Reboot Count
 
 **URL** : `/equisat/data/batteryCharging/rebootCount`
 
