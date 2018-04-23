@@ -13,9 +13,26 @@ Welcome to the api wiki!
 * [Reboot count](https://github.com/BrownSpaceEngineering/api/wiki/Reboot-Count)
 * [Time to flash]
 * [Event history]
-* Imu
+* IMU
   - [IMU Gyroscope]
   - [IMU Magnetometer]
   - [IMU Accelerometer]
 * IR
   - [IR Ambient Temperature]
+  - [IR Object Temperature]
+* LED
+  - [LED Current]
+  - [LED Temperature]
+* Lifepo
+  - [Lifepo Current]
+  - [Lifepo Temperature]
+  - [Lifepo Voltage]
+* LiOn
+  - [LiOn Current]
+  - [LiOn Temperature]
+  - [LiOn Voltage]
+* Photodiode
+* Processor Temperature
+* Radio
+  - [Radio Current]
+  - [Radio Temperature]
