@@ -1,4 +1,4 @@
-# Preamble
+# BatteryChargingDigitalSignal
 
 **URL** : `/equisat/data/batteryCharging/digitalSignal`
 
