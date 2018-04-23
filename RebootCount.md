@@ -1,6 +1,6 @@
 # Reboot Count
 
-**URL** : `/equisat/data/batteryCharging/rebootCount`
+**URL** : `/equisat/data/currentData/currentDataRebootCount`
 
 **Method** : `GET`
 
