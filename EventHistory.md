@@ -42,7 +42,7 @@ Retrieves all eventHistory objects
 
 ***
 
-**URL** : `/equisat/data/batteryCharging/currentDataRebootCount/5`
+**URL** : `/equisat/data/eventHistory/5`
 
 **Method** : `GET`
 
