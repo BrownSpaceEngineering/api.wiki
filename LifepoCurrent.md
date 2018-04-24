@@ -1,4 +1,4 @@
-# LED Temperature
+# LifePo Current
 
 **URL** : `/equisat/data/lifepo/lifepoCurrent`
 
