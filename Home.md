@@ -18,11 +18,11 @@ Welcome to the api wiki!
   - [IMU Magnetometer](https://github.com/BrownSpaceEngineering/api/wiki/ImuMagnetometer)
   - [IMU Accelerometer](https://github.com/BrownSpaceEngineering/api/wiki/ImuAccelerometer)
 * IR
-  - [IR Ambient Temperature]
-  - [IR Object Temperature]
+  - [IR Ambient Temperature](https://github.com/BrownSpaceEngineering/api/wiki/IrAmbientTemperature)
+  - [IR Object Temperature](https://github.com/BrownSpaceEngineering/api/wiki/IrObjectTemperature)
 * LED
-  - [LED Current]
-  - [LED Temperature]
+  - [LED Current](https://github.com/BrownSpaceEngineering/api/wiki/LedCurrent)
+  - [LED Temperature](https://github.com/BrownSpaceEngineering/api/wiki/LedTemperature)
 * Lifepo
   - [Lifepo Current]
   - [Lifepo Temperature]
