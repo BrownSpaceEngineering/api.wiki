@@ -50,7 +50,7 @@ Retrieves all imuGyroscope objects
 
 **Method** : `GET`
 
-Retrieve imyGyroscope with id 5
+Retrieve imuGyroscope with id 5
 
 ## Success Response
 
