@@ -1,6 +1,6 @@
 # Processor Temperature
 
-**URL** : `/equisat/data/processorTemperature/processorTemperature`
+**URL** : `/equisat/data/processor/processorTemperature`
 
 **Method** : `GET`
 
