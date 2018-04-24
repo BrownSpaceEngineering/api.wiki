@@ -24,15 +24,15 @@ Welcome to the api wiki!
   - [LED Current](https://github.com/BrownSpaceEngineering/api/wiki/LedCurrent)
   - [LED Temperature](https://github.com/BrownSpaceEngineering/api/wiki/LedTemperature)
 * Lifepo
-  - [Lifepo Current]
-  - [Lifepo Temperature]
-  - [Lifepo Voltage]
+  - [Lifepo Current](https://github.com/BrownSpaceEngineering/api/wiki/LifepoCurrent)
+  - [Lifepo Temperature](https://github.com/BrownSpaceEngineering/api/wiki/LifepoTemperature)
+  - [Lifepo Voltage](https://github.com/BrownSpaceEngineering/api/wiki/LifepoVoltage)
 * LiOn
-  - [LiOn Current]
-  - [LiOn Temperature]
-  - [LiOn Voltage]
-* Photodiode
-* Processor Temperature
+  - [LiOn Current](https://github.com/BrownSpaceEngineering/api/wiki/LionCurrent)
+  - [LiOn Temperature](https://github.com/BrownSpaceEngineering/api/wiki/LionTemperature)
+  - [LiOn Voltage](https://github.com/BrownSpaceEngineering/api/wiki/LionVoltage)
+* [Photodiode](https://github.com/BrownSpaceEngineering/api/wiki/Photodiode)
+* [Processor Temperature](https://github.com/BrownSpaceEngineering/api/wiki/ProcessorTemperature)
 * Radio
-  - [Radio Current]
-  - [Radio Temperature]
+  - [Radio Current](https://github.com/BrownSpaceEngineering/api/wiki/RadioCurrent)
+  - [Radio Temperature](https://github.com/BrownSpaceEngineering/api/wiki/RadioTemperature)
